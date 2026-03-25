@@ -1,7 +1,7 @@
 import dotenv from "dotenv";
-import express from "express"; // Fix 1: You must import express
+//import express from "express"; // Fix 1: You must import express
 import connectDB from "./config/database.js";
-
+import app from "./app.js"; // Import the app from app.js
 import path from "path";
 
 dotenv.config({
@@ -9,7 +9,7 @@ dotenv.config({
 });
 
 console.log("DEBUG: Your URL is:", process.env.MONGODB_URL);
-const app = express(); // Fix 2: You must initialize the app object
+// const app = express(); // Fix 2: You must initialize the app object
 
 const startServer = async () => {
     try {
